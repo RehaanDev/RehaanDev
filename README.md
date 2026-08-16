@@ -160,9 +160,9 @@ A multi-branch platform for bookings, CRM, analytics, subscriptions and business
 
 🥈 **2nd Runner-Up — Google Cloud LABYRINTH**
 
-🥇 **1st Place — National IT Olympiad 2020**
+🏅 **Recognized as the MVP(Most Valuable Player) in Team in Google Dev Sprint and International Hackathon 2026**
 
-🤖 **Featured through Google's Built With AI initiative**
+🤖 **Featured on Google Official website of INNOVATION In Built With AI 2026**
 
 🚀 **Founder & Software Engineer — StackBIZ**
 
