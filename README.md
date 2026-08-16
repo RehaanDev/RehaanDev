@@ -34,7 +34,7 @@ I enjoy being somewhere between **engineering, product building, AI, and a littl
 
 ## ⚡ What I Do
 
-```text
+``text
 💡 Idea
    ↓
 🧠 Brainstorm
@@ -176,7 +176,7 @@ A multi-branch platform for bookings, CRM, analytics, subscriptions and business
 
 ## 🧠 My Developer Philosophy
 
-```text
+``text
 "Have an idea?"
         ↓
     Brainstorm it.
