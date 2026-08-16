@@ -154,7 +154,7 @@ A multi-branch platform for bookings, CRM, analytics, subscriptions and business
 
 <div align="center">
 
-🏆 **Golden Book of World Records — Robotics**
+🏆 **Official Golden Book of World Records Attempt — Robotics**
 
 🥈 **2nd Runner-Up — Belgavi's Best Developer, Google DevFest 2025**
 
@@ -174,28 +174,27 @@ A multi-branch platform for bookings, CRM, analytics, subscriptions and business
 
 ---
 
-## 🧠 My Developer Philosophy
+## ⚡ How I Build
 
-``text
-"Have an idea?"
-        ↓
-    Brainstorm it.
-        ↓
-"Sounds impossible?"
-        ↓
-    Build it anyway.
-        ↓
-"Something broke?"
-        ↓
-    Debug it.
-        ↓
-"Finally works?"
-        ↓
-    Ship it. 🚀
-        ↓
-"What's next?"
-        ↓
-    Build something crazier.
+<div align="center">
+
+💡 <b>Idea</b>
+&nbsp;→&nbsp;
+🧠 <b>Brainstorm</b>
+&nbsp;→&nbsp;
+🏗️ <b>Architect</b>
+&nbsp;→&nbsp;
+💻 <b>Build</b>
+&nbsp;→&nbsp;
+🐛 <b>Debug</b>
+&nbsp;→&nbsp;
+☁️ <b>Deploy</b>
+&nbsp;→&nbsp;
+📊 <b>Improve</b>
+&nbsp;→&nbsp;
+🚀 <b>Ship</b>
+
+</div>
 
 ---
 
