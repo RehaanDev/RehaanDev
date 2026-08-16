@@ -34,22 +34,25 @@ I enjoy being somewhere between **engineering, product building, AI, and a littl
 
 ## ⚡ What I Do
 
-``text
-💡 Idea
-   ↓
-🧠 Brainstorm
-   ↓
-🏗️ Architect
-   ↓
-💻 Build
-   ↓
-🐛 Debug
-   ↓
-☁️ Deploy
-   ↓
-📊 Improve
-   ↓
-🚀 Ship
+<div align="center">
+
+💡 <b>Idea</b><br>
+↓<br>
+🧠 <b>Brainstorm</b><br>
+↓<br>
+🏗️ <b>Architect</b><br>
+↓<br>
+💻 <b>Build</b><br>
+↓<br>
+🐛 <b>Debug</b><br>
+↓<br>
+☁️ <b>Deploy</b><br>
+↓<br>
+📊 <b>Improve</b><br>
+↓<br>
+🚀 <b>Ship</b>
+
+</div>
 
 ## 🚀 Currently Building
 
